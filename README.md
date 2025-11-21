@@ -1,7 +1,7 @@
-# NixOS Boot Theme
+# Xinux Plymouth Boot Theme
 ![image](https://github.com/SergioRibera/s4rchiso-plymouth-theme/assets/56278796/0c6fc706-9131-4a94-bac9-ce4c8a7cd7a1)
 
-Animated plymouth theme with NixOs logo and elegant look.
+Animated plymouth theme with Xinux logo and elegant look.
 
 ### Flake Install
 
@@ -9,7 +9,7 @@ Include in your `flake.nix` inputs:
 
 ```nix
 inputs.mac-style-plymouth = {
-  url = "github:SergioRibera/s4rchiso-plymouth-theme";
+  url = "github:xinux-org/xinux-plymouth-theme";
   inputs.nixpkgs.follows = "nixpkgs";
 };
 ```
@@ -42,10 +42,10 @@ Configurate plymouth
 ```nix
 { pkgs, ... }: let
     mac-style-src = pkgs.fetchFromGitHub {
-      owner = "SergioRibera";
-      repo = "s4rchiso-plymouth-theme";
-      rev = "bc585b7f42af415fe40bece8192d9828039e6e20";
-      sha256 = "sha256-yOvZ4F5ERPfnSlI/Scf9UwzvoRwGMqZlrHkBIB3Dm/w=";
+      owner = "xinux-org";
+      repo = "xinux-plymouth-theme";
+      rev = "";
+      sha256 = "";
     };
     mac-style-load = pkgs.callPackage mac-style-src {};
 in {
