@@ -1,5 +1,11 @@
-# Xinux Plymouth Boot Theme
-![image](https://github.com/SergioRibera/s4rchiso-plymouth-theme/assets/56278796/0c6fc706-9131-4a94-bac9-ce4c8a7cd7a1)
+
+<p align="center">
+    <h3 align="center">Xinux Plymouth Theme</h3>
+</p>
+
+<p align="center">
+    <img src=".github/assets/xinux.png" alt="Xinux Plymouth">
+</p>
 
 Animated plymouth theme with Xinux logo and elegant look.
 
