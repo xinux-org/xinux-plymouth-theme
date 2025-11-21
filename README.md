@@ -50,8 +50,8 @@ Configurate plymouth
     mac-style-src = pkgs.fetchFromGitHub {
       owner = "xinux-org";
       repo = "xinux-plymouth-theme";
-      rev = "6ccd64447719fd2c603f9ce29add09b1e1e66ac6";
-      sha256 = "sha256-qnMbkbSriXFSt+3E++7TjDIF3qOVqZ4VVYwGjYgh6E4=";
+      rev = "";
+      sha256 = "";
     };
     mac-style-load = pkgs.callPackage mac-style-src {};
 in {
@@ -64,6 +64,3 @@ in {
   };
 }
 ```
-
-## Acknowledgments
-* [Based on MacOs style](https://www.gnome-look.org/p/2112595)
